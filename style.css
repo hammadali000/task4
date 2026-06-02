@@ -15,7 +15,7 @@ body{
     display: flex;
     justify-content: space-between;
     margin-left: 2vw;
-    padding: 5px;
+    padding: 1vw;
     margin-right: 2vw;
 }
 .logo{
@@ -26,8 +26,8 @@ body{
 }
 .header-text{
     font-family: Georgia, serif;
-    padding-top: 12px;
-    padding-right: 19px;
+    padding-top: 2vw;
+    padding-right: 0.5vw;
 }
 
 .header-text h2{
@@ -44,20 +44,28 @@ body{
 }
 .header-text h1{
   font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
-    font-size: 43px;
+    font-size: 3.2vw;
     font-weight: 900;
     letter-spacing: 3px;
 }
 
 .header-text h3{
     font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
-    font-size: 24px;
+    font-size: 1.8vw;
     font-weight: normal;
 }
 
 /* nav */
+#toggle{
+    font-size: 2vw;
+    font-weight: 800;
+    /* color: white; */
+    visibility: hidden;
+}
+
 
 nav{
+    height: 8.5vh;
     margin-left: 2vw;
     margin-right: 2vw;
     font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
@@ -65,8 +73,7 @@ nav{
 }
 .nav-text {
     padding-left: 34%;
-    height: 4vw;
-    font-size: 22px;  
+    font-size: 1.6vw;  
     display: flex;
     gap: 3%;
     justify-content: center;
@@ -81,11 +88,8 @@ nav{
     justify-content: center;
     align-items: center;
     width: 6vw;
-    height: 55px;
+    height: 4vw;
     background-color: gray;
-}
-.nav-toggle{
-    display: none;
 }
 
 /* mid */
@@ -96,7 +100,7 @@ nav{
     margin-right: 2%;
     display: flex;
     justify-content: center;;
-    margin-top: 30px;
+    margin-top: 3vw;
 }
 
 
@@ -125,7 +129,7 @@ width: 58%;
 }
 .question{
 color: blue;
-  font-size: 45px;
+  font-size: 3.5vw;
    font-weight: bold;}
 .firststep{
     display: flex;
@@ -135,43 +139,40 @@ height: 40px;
     display: inline-block;
     color: white;
     background-color:  #750202;
-    font-size: 30px;
+    font-size: 2vw;
 }
 .lefttext{
     height: 67px;
     width: 50%;
-margin-left: 39px;
-font-size: 22px;
+margin-left: 3vw;
+font-size: 1.5vw;
 display: flex;
 justify-content: center;
 align-items: center;
-margin-top: 16px;
+margin-top: 1.2vw;
 }
 .midright-para{
-width: 95%;
-margin-top: 50px;
-margin-left: 16px;
+width: 100%;
+margin-top: 4vw;
+margin-left: 1.2vw;
 }
 .midright-para p{
-    padding-left: 18px;
-    font-size: 21px;
+    padding-left: 1vw;
+    font-size: 1.3vw;
 }
 
 .input{  
-    margin-left: 15px;
-    margin-top: 10px;
+    margin-left: 1vw;
+    margin-top: 1vw;
     display: flex;
     justify-content: center;
-
-border: 2px solld black;
 }
 input{
-        border: 2px solid black;
     width:65%;
     
 }
 label{
-    font-size: 12px;
+    font-size: 0.8vw;
     font-weight: bold;
 }
 .parent{ 
@@ -182,46 +183,47 @@ label{
         row-gap: 9px;
     }
 #phone{
-    font-size: 12px;
+    font-size: 0.8vw;
 }
 
 .name{
-margin-left: 5px;
+margin-left: 0.5vw;
 width: 75%;
 height: 20px;
 }
 .email{
-margin-left: 2px;
+margin-left: 0.3vw;
 width: 75%;
 height: 20px;
 }
 .phone{
+    margin-left: 0.1vw;
 width: 75%;
 height: 20px;
 }
 .confidential{ 
     width: 50%;
-padding-top: 16px;
-padding-right: 90px;
+padding-top: 1.2vw;
+padding-right: 7vw;
 
 
 }
 .confidential img{
     border: 2px solid bl;
-width: 200px;
+width: 100%;
 transform: rotate(10deg);
 }
 
 .area{
-    margin-top: 10px;
+    margin-top: 1vw;
 
 }
 textarea{
-    margin-top: 26px;
+    margin-top: 2vw;
 display: flex;
 justify-content: center;
 align-items: center;
-    margin-left: 24px;
+    margin-left: 2vw;
     width: 90%;
     height: 11vh;
         font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
@@ -231,21 +233,21 @@ color: rgb(70, 69, 69);
 }
 .privacy{    
 
-    margin-top: 20px;
+    margin-top: 2vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: rgb(116, 109, 109); 
     margin-left: 5%;
-    padding-bottom: 15px;
+    padding-bottom: 1vw;
 }
 .privacy p{
-margin-left: 1px;
+font-size: 1vw;
 }
 .privacy button{                        
     border: 1px solid #800000;
     box-shadow: 0 0 20px 2px rgba(255, 255, 255, 0.4);
-    font-size: 20px;
+    font-size: 1.5vw;
     font-weight: 900;
     width: 61%;
     height: 49px;
@@ -258,8 +260,8 @@ margin-left: 1px;
     display: flex;
     justify-content: center;
         background-color: white;
-    padding-top: 50px; 
-    margin-left: 50px;
+    padding-top: 5vw; 
+    margin-left: 2vw;
 }
 /* leftsight */
 .leftsight{
@@ -267,25 +269,25 @@ margin-left: 1px;
 
 }
 .textimg{
-    margin-top: 10px;
+    margin-top: 1vw;
     display: flex;
 }
 .text{
-    width: 335px;
-    font-size: 19px;
+    width: 100%;
+    font-size: 1.3vw;
     display: flex;
     flex-direction: column;
     row-gap:8px;
 }
 .leftsight-img{
-margin-left: 13px;
+margin-left: 1vw;
     width: 50%;
 }
 .leftsight-img img{
     height: 110px;
 }
 .leftsight .hr-shadow{
-    width: 200px;
+    width: 70%;
     height: 1px;
 background: gray;
 }
@@ -293,13 +295,13 @@ background: gray;
 .leftsight .laststep{
 display: flex;
 flex-direction: column;
-    margin-top: 30px;
+    margin-top: 3vw;
     justify-content: center;
     align-items: center;
 }
 .leftsight button{
     color: white;
-    font-size: 20px;
+    font-size: 1.5vw;
     width: 40%;
     height: 30px;  
       background-color: #ac0404;
@@ -307,7 +309,7 @@ flex-direction: column;
 .line{
     /* border: 2px solid black; */
 
-    width: 1px;
+    width: 0.1%;
     height: 300px;
 background: gray; 
 }
@@ -323,39 +325,37 @@ background: gray;
 
 }
 .midsight-text{
+font-size: 1.8vw;
 width: 50%;
 display: flex;
 flex-direction: column;
 row-gap: 8px;
-
-/* margin-bottom: 69px; */
-
 }
 
 .part1{     
 
     display: flex;
-    padding-left: 16px;
-        border: 2px solid black;
+    padding-left: 1vw;
+        
 }
 .midsight .hr-shadow{ 
-    margin-top: 17px;
-    width: 240px;
+    margin-top: 2vw;
+    width: 90%;
     height: 1px;
 background: gray;
 }
 .part1 button{ 
-    margin-left: 55px;
+    margin-left: 3vw;
     color: white;
-    font-size: 16px;
+    font-size: 1.5vw;
     width: 55%;
     height: 33px;  
       background-color: #ac0404;
 }
-.pic1{
-        border: 2px solid black;
-    width: 100px;
-margin-left: 2px;
+.pic1{  
+    margin-top: 3vw;
+    width: 10%;
+
 }
 .pic1 img{
     width: 230px;
@@ -366,6 +366,7 @@ margin-left: 2px;
     width :  100%;
     height : 1px;
 background : gray; 
+margin-top: 2vw;
 }
 
 .text2{
@@ -373,34 +374,33 @@ width: 50%;
 
 } 
 .text2 p{
-    /* margin-top: 10px; */
-    font-size: 18px;
+    font-size: 1.4vw;
     font-weight: 550;
 
 }
 .case{     
-    padding-left: 16px;
-    margin-top: 43px;
+    padding-left: 1vw;
+    margin-top: 1.3vw;
     display: flex;
 }
 .case .hr-shadow{
     position: relative;
     z-index: 10;
-    width: 190px;
+    width: 90%;
     height: 1px;
 background: gray;
 }
 .case button{
 
-    margin-left: 55px;
+    margin-left: 4vw;
     color: white;
-    font-size: 16px;
-    width: 40%;
+    font-size: 1.5vw;
+    width: 55%;
     height: 33px;  
       background-color: #ac0404;
 }
  .order{
-padding-right: 40px;
+padding-right: 4vw;
     width: 50%;
     height: 150px;
 
@@ -410,7 +410,7 @@ padding-right: 40px;
     width: 190px;
 }
 .line3{
-    margin-right: 40px;
+    margin-right: 4vw;
  width: 1px;
     height: 300px;
 background: gray; 
@@ -421,7 +421,7 @@ background: gray;
 /* rightsight */
 .rightsight{
     
-    margin-right: 40px;
+    margin-right: 2vw;
 
 }
 .qqq{
@@ -436,23 +436,25 @@ display: flex;
     gap: 15px;
 }
 .rightsight h2{
-    margin-top: 16px;
+    margin-top: 2vw;
             width: 190px;
 
 }
 
 .rightsight p{
+    margin-top: 1vw;
     width: 280px;
-    font-size: 20px;
+    font-size: 1.4vw;
 
 
 }
 .line4{
+    margin-top: 1vw;
     width: 230px;
-    margin-left: 80px;
+    margin-left: 5vw;
 }
  .rightsight-last button{
-    margin-left: 150px;
+    margin-left: 7vw;
 color: white;
     font-size: 16px;
     width: 45%;
@@ -476,7 +478,9 @@ height: 810px;
     margin-left: 2%;
     padding-top: 50px;
 }
-
+.last-sec{  
+    display: flex;
+}
 .lastsection h2{
 }
 .leftdiv{
@@ -484,8 +488,8 @@ width: 25%;
 }
 .leftbar{
 position: relative;
-    margin-top: 10px;
-    margin-left: 40px;
+    margin-top: 19px;
+    margin-left: 10px;
     display: block; 
     background-color: gray;
     height: 50px;
@@ -527,7 +531,7 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
  }
  .lastsection h3{
     width: 5%;
-    margin-top: 20px;
+    margin-top: 40px;
     margin-left: 100px;
 
  }
@@ -543,11 +547,11 @@ background:linear-gradient(to bottom,#B01217,#6F0000);
  }
  .midbar p{
     margin-top: 16px;
-    font-size: 26px;
+    font-size: 19px;
  }
 
  .rightbar{
-margin-left: 19px;
+margin-left: 29px;
  }
 
  .client{
@@ -575,14 +579,12 @@ width: 17vw;
 
 
  .download{
-            /* border: 2px solid black; */
 margin-top: 16px;
  }
  .download h2{
 /* width: 80%; */
  }
  .download p{
-        /* border: 2px solid black; */
 font-size: 22px;
 width: 16vw;
  }
@@ -602,7 +604,6 @@ margin-top: 26px;
 
  }
  .contact p{
-/* border: 2px solid black; */
 font-size: 22px;
 width: 16vw;
  }        
@@ -630,7 +631,6 @@ width: 16vw;
 
 .follow {
     margin-top: 16px;
-    /* border: 2px solid black; */
 display: flex; 
 justify-content: center;
 flex-direction: column;
@@ -639,6 +639,5 @@ align-items: center;
 .follow h3{ 
     font-size: 23px;
     margin-right: 90px;
-        /* border: 2px solid black; */
 width: 50%;
 }
