@@ -1,102 +1,36 @@
 @media  screen and (max-width:1200px) {
 .header-text h2{
-font-size: 2vw;
+    font-size: 1.3rem;
 } 
 .header-number{
-    height: 0.3vw;
-}
-.header-text h1{
-    font-size: 3.5vw;
-}
-.header-text h3{
-    font-size: 1.9vw;
-}
-.home p{
-    height: 3.4vw;
-}
-.img-left{
-    width: 90%;
-}
-.midright{
-    width:42%;   
+    width: 96%;
 }
 .question{
-  font-size: 3.5vw;
-   }
-.firststep{
-height: 40px;
-}
-.RED-BTN{
-    font-size: 2vw;
-}
-.lefttext{
-    height: 67px;
-    width: 50%;
-margin-left: 3vw;
-font-size: 1.5vw;
-margin-top: 1.2vw;
-}
-.midright-para{
-width: 100%;
-margin-top: 5vw;
-margin-left: 1.2vw;
-}
-.midright-para p{
-    padding-left: 1vw;
-    font-size: 1.3vw;
-}
-.input{  
-    margin-left: 1.8vw;
-    margin-top: 1vw;
-}
-input{
-    width:65%;   
-}
-label{
-    font-size: 0.8vw;
-}
-.parent{ 
-    width: 55%;
-        align-items: center;
-        flex-direction: column;
-        row-gap: 9px;
-    }
-#phone{
-    font-size: 0.8vw;
-}
-.confidential{ 
-    width: 50%;
-padding-top: 1.2vw;
-padding-right: 5vw;
-}
-.area{
-    margin-top: 1vw;
-}
-textarea{
-    margin-top: 2vw;
-    margin-left: 2vw;
-    width: 90%;
-    height: 11vh;
-}
-.privacy{    
-    margin-top: 0.3vw;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-left: 5%;
-    padding-bottom: 1vw;
+  font-size: 2.5rem;
+   font-weight: bold;
 }
 .privacy p{
-margin-left: 0.5vw;
+font-size: 1rem;
 }
 .privacy button{                        
-    font-size: 1.5vw;
-    width: 61%;
-    height: 49px;
-        margin-right: 6%;
+    font-size: 0.8rem;
+    width: 50%;
+    height: 7vh;
+    margin-right: 4vw;
 }
-}
+.dua{
+    font-size: 1rem;
+ }
+.learn{ 
+margin-left: 3vw;
+    font-weight: 550;
+ }
 
+ .learn img{
+width: 7%;
+ }
+
+}
 
 @media  screen and (max-width:992px) {
    
@@ -121,88 +55,72 @@ margin-left: 0.5vw;
 .home p{
      height: 4vw;
 }
-.img-left{
-    width: 90%;
+.banner-div {
+    width: 55%; 
 }
-.midright{
-    width:42%;
-    margin-bottom: 4px;  
+.img-left{
+    width: 100%;
+}
+.midright {
+    margin-right: 9vw; 
+        width: 49%; 
+
 }
 .question{
-  font-size: 3.5vw;
+  font-size: 2rem;
 }
 .firststep{
-height: 40px;
+    display: flex;
+height: 2vw;
 }
-.RED-BTN{
-    font-size: 2vw;
+.RED-BTN{      
+    font-size: 1rem;
 }
 .lefttext{
-    height: 4vw;
-    width: 50%;
-margin-left: 3vw;
-font-size: 1.5vw;
-margin-top: 1.2vw;
+    margin-top: 0.5vw;
+    margin-left: 3vw;
+font-size: 1.2rem;
 }
 .midright-para{
-width: 100%;
-margin-top: 3vw;
-margin-left: 1.2vw;
+    margin-top:6vw;
+margin-left: 2vw;
+width: 90%;
 }
 .midright-para p{
-    padding-left: 1vw;
-    font-size: 1.3vw;
+    font-size: 0.8rem;
 }
 .input{  
-    margin-left: 1.8vw;
-    margin-top: 1vw;
- }
+margin-top: 0.9vw;
+}
 input{
-    width:65%;
+    width:35%;
 }
 label{
     font-size: 0.8vw;
+    font-weight: bold;
 }
 .parent{ 
-    width: 55%;
+    margin-left: 1vw;
     }
-#phone{
-    font-size: 0.8vw;
-}
-.confidential{ 
-    width: 48%;
-padding-top: 1.2vw;
-padding-right: 5vw;
 
-}
 .area{
-    margin-top: 1vw;
-
+margin-top: 0.9vw;
+margin-left: 0.9vw;
 }
 textarea{
-    margin-top: 1.3vw;
-margin-left: 2vw;
-    width: 90%;
-    height: 8vh;
-font-size: medium;
+    height: 6vh;
+        font-size: 1.4vw;
+
 }
-.privacy{    
-    margin-top: 0.3vw;
-    display: flex;
-    align-items: center;
-    margin-left: 5%;
-    padding-bottom: 1vw;
-}
+
 .privacy p{
-margin-left: 0.5vw;
+font-size: 0.8rem;
 }
-.privacy button{    
-    margin-top: 1vw;                    
-    font-size: 1.2vw;
-    font-weight: 900;
-    width: 59%;
-    height: 8vh;
-    margin-right: 2vw;
+.privacy button{                        
+    font-size: 0.8rem;
+    width: 50%;
+    height: 6vh;
+    color: white;
 }
 .mid2{
 padding-left: 4vw;
@@ -406,17 +324,33 @@ margin-left: 8vw;
     margin-top: 4vh;
     margin-left: 100px;
  }
+ .learn{ 
+    color:white;
+    margin-top: 8px;
+margin-left: 7vw;
+    font-weight: 550;
+ }
+
+ .learn img{
+width: 7%;
+margin-top: 1vw;
+ }
+.more{
+    margin-top: 3vw;
+    font-size: 1.5rem;
+    width: 505px;
+ }
  .midbar{
     width: 48%;
-    margin-left: 2vw;
+    margin-left: 5vw;
  }
  .midbar p{
     margin-top: 16px;
     font-size: 19px;
  }
  .rightbar{
-    margin-top: 7vh;
-margin-left: 29px;
+    margin-top: 10vh;
+margin-left: 2vw;
  }
  .client p{
 width: 17vw;
@@ -486,9 +420,6 @@ width: 50%;
 }   
 }
 
-
-
-
 @media  screen and (max-width:768px) {
 /* header */
 .logo{
@@ -498,32 +429,21 @@ width: 50%;
     width: 100%;
 }
 .header-text{
-    font-family: Georgia, serif;
     padding-top: 1vw;
     padding-right: 0.5vw;
 }
 .header-text h2{
     font-size: 2vw;
-    letter-spacing: 2px;
-    font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
-    color: #8B1E1E;
-    font-weight: bold;
-} 
+    } 
 .header-number{
     width: 99%;
     height: 4px;
-    background-color: rgb(77, 76, 76);
 }
 .header-text h1{
-  font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
     font-size: 3.5vw;
-    font-weight: 900;
-    letter-spacing: 3px;
 }
 .header-text h3{
-    font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
     font-size: 2vw;
-    font-weight: normal;
 }
 
 /* nav */
@@ -558,7 +478,7 @@ color: white;
     gap: 2vw;
 }
 .banner-div{      
-width: 90%;
+width: 70%;
 }
 .gurantee_banner{
     width: 100%;
@@ -569,61 +489,71 @@ width: 90%;
 }
 
 .midright{
-    width:88%;
-    margin-right: 1vw;
+    width:70%;
+    height: auto;
+    margin-left: 15vw;
    
 }
 .question{
-    margin-top: 5vw;
-  font-size: 5vw;
+  font-size: 2rem;
 }
-.RED-BTN{
-    font-size: 4vw;
+.firststep{
+    display: flex;
+height: 5vw;
+}
+.RED-BTN{      
+    font-size: 1.5rem;
 }
 .lefttext{
-font-size: 2.5vw;
-margin-top: 2vw;
+    margin-top: 0.5vw;
+    margin-left: 3vw;
+font-size: 1.2rem;
 }
 .midright-para{
-width: 100%;
-margin-top: 3vw;
-margin-left: 1.2vw;
+    margin-top:6vw;
+margin-left: 2vw;
+width: 90%;
 }
 .midright-para p{
-    font-size: 2.5vw;
+    font-size: 1rem;
+}
+.input{  
+margin-top: 0.9vw;
 }
 input{
-    width:75%;   
+    width:35%;
 }
 label{
-    font-size: 1.4vw;
+    font-size: 0.8vw;
+    font-weight: bold;
 }
-#phone{
-    font-size: 1.5vw;
-}
-
 .parent{ 
-    width: 60%;
-  }
-
-.confidential{
-padding-right: 25vw;
+    margin-left: 1vw;
+    }
+.confidential{ 
+    width: 41%;
+              margin-top: 0.9vw;
+              margin-right: 19vw;
+}
+.area{
+margin-top: 0.9vw;
+margin-left: 0.9vw;
 }
 textarea{
-    height: 18vh;
+    height: 6vh;
+        font-size: 1.4vw;
+    width: 80%;
 }
-
 .privacy p{
-margin-left: 0.5vw;
-font-size: 1.9vw;
+font-size: 0.8rem;
 }
-.privacy button{    
-    font-size: 2vw;
-    width: 59%;
-    height: 8vh;
-    margin-right: 6vw;
+.privacy button{                        
+      font-size: 1rem;
+    font-weight: 900;
+    width: 45%;
+    height: 7vh;
+    margin-right: 14vw;
 }
-
 .mid2{
 
     display: flex;
@@ -664,15 +594,24 @@ background: gray;
     font-size: 2.5vw;
     margin-top: 4vh;
  }
+ .leftbar{
+    height: 10vh;
+    width: 80%;
+ }
  .lastsection h3{
     width: 5%;
     margin-top: 4vh;
     margin-left: 9vw;
  }
+
  .midbar{
     margin-top: 4vw;
     width: 48%;
     margin-left: 2vw;
+ }
+ .midbar h1{
+    width: 100%;
+font-size: 3.5vw;
  }
  .rightbar{
     margin-top: 7vh;   
@@ -726,12 +665,159 @@ margin-left: 2vw;
 .follow {
     margin-left: 3vw;
     margin-top: 2vh;
+
 }
 .follow-us{
 margin-left: 5vw;
 }
 .follow h3{ 
-    font-size: 23px;
+    font-size: 1.5rem;
     margin-right: 9vw;
 }
 }
+
+
+
+@media  screen and (max-width:450px) {
+
+
+  /* header */
+  
+  header{
+    display: flex;
+    flex-direction: column;
+width: 139%;
+  }
+.logo{
+    width: 100%;
+}
+.logo img{
+    width: 100%;
+}
+.header-text{
+    padding-left: 24vw;
+    padding-top: 6vw;
+    padding-right: 0.5vw;
+}
+.header-text h2{
+    font-size: 1.3rem;
+    } 
+.header-number{
+    width: 59%;
+    height: 4px;
+}
+.header-text h1{
+    font-size: 2.3rem;
+}
+.header-text h3{
+    font-size: 1.3rem;
+}
+
+/* nav */
+nav{
+width: 132%;
+}
+
+#toggle{
+    font-size: 2.7rem;
+}
+.nav-text p{
+        display: none;
+}
+.home p{
+    display:none;   
+}
+
+/* mid */
+
+
+.mid{ 
+    margin-top: 5vw;
+    margin-left: 15vw;
+}
+.banner-div{      
+width: 100%;
+}
+.gurantee_banner{
+    width: 100%;
+}
+
+.midright{
+
+    width:100%;
+    height: 60vh;
+margin-top: 5vw;   
+}
+.question{
+  font-size: 1.5rem;
+}
+.firststep{
+height: 5vh;
+}
+.RED-BTN{      
+    font-size: 1rem;
+}
+.lefttext{
+    margin-top: 4vw;
+    margin-left: 3vw;
+font-size: 1rem;
+}
+.midright-para{
+margin-top: 8vw;
+margin-left: 2vw;
+width: 90%;
+}
+.midright-para p{
+    font-size: 0.9rem;
+}
+.input{  
+margin-top: 0.9vw;
+}
+
+label{
+    font-size: 0.7rem;
+}
+.parent{ 
+    margin-left: 1vw;
+    }
+    #phone{
+    font-size: 0.7rem;
+}
+.confidential{ 
+    width: 31%;
+              margin-top: 0.9vw;
+              margin-right: 19vw;
+}
+.area{
+margin-top: 2vw;
+margin-left: 0.9vw;
+}
+textarea{
+    height: 6vh;
+        font-size: 1rem;
+    width: 80%;
+}
+.privacy{
+    margin-top: 3vw;
+}
+.privacy p{
+font-size: 0.8rem;
+}
+.privacy button{                        
+      font-size: 0.7rem;
+    font-weight: 900;
+    width: 45%;
+    height: 6vh;
+    margin-right: 19vw;
+}
+.leftsight button{
+    color: white;
+    font-size: 1rem;
+    width: 50%;
+    height: 30px;  
+      background-color: #ac0404;
+}
+}
+
+
+

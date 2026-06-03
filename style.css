@@ -59,111 +59,115 @@ body{
 #toggle{
     font-size: 2vw;
     font-weight: 800;
-    /* color: white; */
     visibility: hidden;
 }
-
-
-nav{
-    height: 8.5vh;
-    margin-left: 2vw;
-    margin-right: 2vw;
-    font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
+nav {
     background: #750202;
+    margin: 0 3%;
+    height: 50px;
+    display: flex;
+    justify-content: flex-end; 
 }
+
 .nav-text {
-    padding-left: 34%;
-    font-size: 1.6vw;  
     display: flex;
-    gap: 3%;
-    justify-content: center;
     align-items: center;
+    height: 100%;
+    width: auto;
+}
 
-}
-.nav-text p{
-    color: white;
-}
-.home p{
+.nav-text p {
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding-left: 0.7rem;  
+    padding-right: 0.7rem; 
+    cursor: pointer;
+    height: 100%;
     display: flex;
-    justify-content: center;
     align-items: center;
-    width: 6vw;
-    height: 4vw;
-    background-color: gray;
+    white-space: nowrap; 
+    text-transform: uppercase;
 }
 
-/* mid */
-
-.mid{
-    background-color: white;
-    margin-left: 2%;
-    margin-right: 2%;
+.nav-text .home {
+    background-color: #6F6F6F;
+    height: 100%;
     display: flex;
-    justify-content: center;;
-    margin-top: 3vw;
+    align-items: center;
 }
 
-
-.banner-div{
-      
-width: 58%;
+.nav-text p:hover {
+    background-color: #8B1E1E;
 }
-.gurantee_banner{
-
+/* mid */ 
+.mid {
+    background-color: #FFFFFF;
+    margin-top: 2.5%;
+    padding: 0;
+    display: flex;
     width: 100%;
 }
 
-.img-left{
-    width: 90%;
-      box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.8);
+.banner-div {
+    margin-left: 5vw; 
+    width: 45%; 
+    display: flex;
+    flex-direction: column;
 }
 
-.midright{
-    background-image: url(assets/form_bg.jpg);
-     box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.8);
-    width:42%;
-    margin-bottom: 4px;
-    background-repeat: no-repeat ;
+.img-left {
+    width: 100%;
+    height: auto;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.4);
+}
+.midright {
+    background-image: url('assets/form_bg.jpg');
+    background-color: #E1E1E1;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.4);
+    background-repeat: no-repeat;
     background-size: cover;
-   
+    border: 1px solid #C5C5C5;
+    margin-left: 2%; 
+    width: 43%; 
+    display: flex;
+    flex-direction: column;
 }
 .question{
 color: blue;
-  font-size: 3.5vw;
-   font-weight: bold;}
+  font-size: 3rem;
+   font-weight: bold;
+}
 .firststep{
     display: flex;
-height: 40px;
+height: 3.5vw;
 }
-.RED-BTN{
+.RED-BTN{      
     display: inline-block;
     color: white;
     background-color:  #750202;
-    font-size: 2vw;
+    font-size: 1.8rem;
 }
 .lefttext{
-    height: 67px;
+    margin-top: 0.5vw;
+    height: 6vw;
     width: 50%;
-margin-left: 3vw;
-font-size: 1.5vw;
+    margin-left: 3.5vw;
+font-size: 1.5rem;
 display: flex;
 justify-content: center;
 align-items: center;
-margin-top: 1.2vw;
 }
 .midright-para{
-width: 100%;
-margin-top: 4vw;
-margin-left: 1.2vw;
+    margin-top: 3.9vw;
+margin-left: 2vw;
+width: 90%;
 }
 .midright-para p{
-    padding-left: 1vw;
-    font-size: 1.3vw;
+    font-size: 1.2rem;
 }
-
 .input{  
-    margin-left: 1vw;
-    margin-top: 1vw;
+margin-top: 0.9vw;
     display: flex;
     justify-content: center;
 }
@@ -187,74 +191,66 @@ label{
 }
 
 .name{
-margin-left: 0.5vw;
 width: 75%;
 height: 20px;
 }
 .email{
-margin-left: 0.3vw;
 width: 75%;
 height: 20px;
 }
 .phone{
-    margin-left: 0.1vw;
 width: 75%;
 height: 20px;
 }
 .confidential{ 
-    width: 50%;
-padding-top: 1.2vw;
-padding-right: 7vw;
-
-
+    width: 39%;
+              margin-top: 0.9vw;
+              margin-right: 10vw;
 }
 .confidential img{
-    border: 2px solid bl;
 width: 100%;
 transform: rotate(10deg);
 }
 
 .area{
-    margin-top: 1vw;
-
+margin-top: 0.9vw;
+margin-left: 0.9vw;
 }
 textarea{
-    margin-top: 2vw;
 display: flex;
 justify-content: center;
 align-items: center;
-    margin-left: 2vw;
     width: 90%;
-    height: 11vh;
+    height: 10vh;
         font-family: 'Myriad Pro', 'Open Sans', Arial, sans-serif;
 font-weight: bold;
 font-size: large;
 color: rgb(70, 69, 69);
 }
 .privacy{    
-
-    margin-top: 2vw;
+margin-top: 0.7vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: rgb(116, 109, 109); 
-    margin-left: 5%;
-    padding-bottom: 1vw;
 }
 .privacy p{
-font-size: 1vw;
+font-size: 1.2rem;
+margin-left: 1vw;
 }
 .privacy button{                        
     border: 1px solid #800000;
     box-shadow: 0 0 20px 2px rgba(255, 255, 255, 0.4);
-    font-size: 1.5vw;
+    font-size: 1rem;
     font-weight: 900;
-    width: 61%;
-    height: 49px;
+    width: 50%;
+    height: 39px;
     color: white;
     background-color: #ac0404;
-    margin-right: 6%;
+    margin-right: 4vw;
 }
+
+
 /* mid2 */
 .mid2{
     display: flex;
@@ -267,6 +263,9 @@ font-size: 1vw;
 .leftsight{
     width: 25%;
 
+}
+.leftsight h2{
+    font-family :'Times New Roman', Georgia, serif;
 }
 .textimg{
     margin-top: 1vw;
@@ -307,15 +306,10 @@ flex-direction: column;
       background-color: #ac0404;
 }
 .line{
-    /* border: 2px solid black; */
-
     width: 0.1%;
     height: 300px;
 background: gray; 
 }
-
-
-
 /* midsight */
 .midsight{
     width: 40%;
@@ -324,36 +318,37 @@ background: gray;
     height: 390px;
 
 }
-.midsight-text{
-font-size: 1.8vw;
-width: 50%;
+.midsight h2{
+    font-family: 'Times New Roman', Georgia, serif;
+}
+.midsight-text{ 
+margin-left: 2vw;
+font-size: 1.2rem;
+width: 36%;
 display: flex;
 flex-direction: column;
 row-gap: 8px;
+
 }
 
 .part1{     
-
     display: flex;
     padding-left: 1vw;
         
 }
 .midsight .hr-shadow{ 
-    margin-top: 2vw;
-    width: 90%;
+   width: 100%;
     height: 1px;
 background: gray;
 }
-.part1 button{ 
-    margin-left: 3vw;
-    color: white;
+.part1 button{
+    margin-left: 2.3vw; 
+       color: white;
     font-size: 1.5vw;
-    width: 55%;
-    height: 33px;  
-      background-color: #ac0404;
-}
+    width: 66%;
+    height: 30px;  
+      background-color: #ac0404;}
 .pic1{  
-    margin-top: 3vw;
     width: 10%;
 
 }
@@ -371,10 +366,16 @@ margin-top: 2vw;
 
 .text2{
 width: 50%;
+margin-left: 1.9vw;
 
 } 
+.text2 h2{
+        font-family: 'Times New Roman', Georgia, serif;
+
+}
 .text2 p{
-    font-size: 1.4vw;
+    margin-top: 0.5vw;
+    font-size: 1.1rem;
     font-weight: 550;
 
 }
@@ -384,19 +385,18 @@ width: 50%;
     display: flex;
 }
 .case .hr-shadow{
+    margin-top: 0.9vw;
     position: relative;
-    z-index: 10;
     width: 90%;
     height: 1px;
 background: gray;
 }
 .case button{
-
-    margin-left: 4vw;
+    margin-left: 2.9vw;
     color: white;
     font-size: 1.5vw;
     width: 55%;
-    height: 33px;  
+    height: 30px;  
       background-color: #ac0404;
 }
  .order{
@@ -415,9 +415,6 @@ padding-right: 4vw;
     height: 300px;
 background: gray; 
 }
-
-
-
 /* rightsight */
 .rightsight{
     
@@ -454,7 +451,7 @@ display: flex;
     margin-left: 5vw;
 }
  .rightsight-last button{
-    margin-left: 7vw;
+    margin-left: 8vw;
 color: white;
     font-size: 16px;
     width: 45%;
@@ -492,11 +489,11 @@ position: relative;
     margin-left: 10px;
     display: block; 
     background-color: gray;
-    height: 50px;
-    width: 72%;
+    height: 10vh;
+    width: 80%;
     padding:18px 18px 16px 24px;
 text-decoration:none;
-background:linear-gradient(to bottom,#8E8E8E,#6F6F6F);
+background:linear-gradient(to bottom,#a09b9b,#6F6F6F);
 box-shadow:
 inset 0 1px 0 rgba(255,255,255,.25),
 0 4px 8px rgba(0,0,0,.35);
@@ -504,19 +501,25 @@ inset 0 1px 0 rgba(255,255,255,.25),
  
   .dua{
         color:white;
-
-    font-size: 19px;
+    font-size: 1rem;
 font-weight: 600;
 letter-spacing: 1px;
 margin-top: -2%;
  }
- .learn{
+ .learn{ 
+    font-size: 1.2rem;
     color:white;
     margin-top: 8px;
-margin-left: 35%;
-
+margin-left: 7vw;
     font-weight: 550;
  }
+
+ .learn img{
+width: 8%;
+margin-top: 1vw;
+    border: 2px solid black;
+ }
+ 
  .leftbar::before{
 content:"";
 position:absolute;
@@ -527,7 +530,7 @@ height:100%;
 background:linear-gradient(to bottom,#B01217,#6F0000);
 }
  .more{
-    margin-top: 36px;
+    margin-top: 3vw;
  }
  .lastsection h3{
     width: 5%;
@@ -570,7 +573,7 @@ width: 17vw;
  }
  .client button{
     font-size: 15px;
-    background-color: #750202;
+    background-color: #a00a0a;
     color: white;
     width: 50%;
     height: 30px;
@@ -590,7 +593,7 @@ width: 16vw;
  }
  .download button{
     font-size: 15px;
-    background-color: #750202;
+    background-color: #a00a0a;
     color: white;
     width: 50%;
     height: 30px;
@@ -609,7 +612,7 @@ width: 16vw;
  }        
  .contact button{
     font-size: 15px;
-    background-color: #750202;
+    background-color: #a00a0a;
     color: white;
     width: 50%;
     height: 30px;
